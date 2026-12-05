@@ -1,0 +1,19 @@
+# 密钥
+.env
+.streamlit/secrets.toml
+.gh_token
+.git_token
+
+# 数据与生成物
+data/
+*.docx
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 备份
+_backup_*/
